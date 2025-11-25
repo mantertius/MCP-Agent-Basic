@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mcp-basic-agent": {
+      "command": "uv",
+      "args": ["run", "python", "mcp_server.py"],
+      "cwd": "E:\\Programming\\MCP-Agent-Basic"
+    }
+  }
+}

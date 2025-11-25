@@ -1,0 +1,21 @@
+execution_engine: asyncio
+logger:
+  transports: []  # Disable console logging to avoid interfering with MCP stdio
+  level: warning
+
+mcp:
+  servers:
+    fetch:
+      command: "uvx"
+      args: ["mcp-server-fetch"]
+    filesystem:
+      command: "npx"
+      args: ["-y", "@modelcontextprotocol/server-filesystem"]
+
+# openai:
+#   default_model: gpt-4o-mini
+  google:
+    default_model: "gemini-2.0-flash"
+
+  anthropic:
+    default_model: "claude-3-haiku-20240307"

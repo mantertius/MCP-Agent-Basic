@@ -1,0 +1,13 @@
+[project]
+name = "mcp-agent-basic"
+version = "0.1.0"
+description = "MCP Agent Server - exposes an AI agent as an MCP server"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mcp-agent[anthropic,google]>=0.2.5",
+    "mcp>=1.0.0",
+]
+
+[project.scripts]
+mcp-agent-server = "mcp_server:main"

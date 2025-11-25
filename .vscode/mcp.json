@@ -1,0 +1,11 @@
+{
+	"servers": {
+		"mcp-basic-agent": {
+			"type": "stdio",
+			"command": "uv",
+			"args": ["run", "python", "mcp_server.py"],
+			"cwd": "E:\\Programming\\MCP-Agent-Basic"
+		}
+	},
+	"inputs": []
+}
